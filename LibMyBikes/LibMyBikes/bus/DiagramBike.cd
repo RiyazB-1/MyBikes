@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="LibMyBikes.bus.Bike" Collapsed="true">
+    <Position X="4.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAAAEAAIAEAAAAAAABAEEBAQCBAQAAgQIAAAE=</HashCode>
+      <FileName>bus\Bike.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="LibMyBikes.bus.Date" Collapsed="true">
+    <Position X="6" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAkAAAAJAAAAAAEAAAAAAAAAAQAAAAEAAAAAAAAAAA=</HashCode>
+      <FileName>bus\Date.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="LibMyBikes.bus.MountainBike" Collapsed="true">
+    <Position X="7.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIAEAAAAAAAAAEAAAAAAAABAAAAAQAE=</HashCode>
+      <FileName>bus\MountainBike.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="LibMyBikes.bus.RoadBike" Collapsed="true">
+    <Position X="4.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAAAAABECAAAAAgAAAAAAABAE=</HashCode>
+      <FileName>bus\RoadBike.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="LibMyBikes.bus.Validator" Collapsed="true">
+    <Position X="6" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAACAAAAAQAAAAAAAAAAAAAAAAADAAAAAAAA=</HashCode>
+      <FileName>bus\Validator.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="LibMyBikes.bus.IMovable" Collapsed="true">
+    <Position X="4.25" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>bus\IMovable.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Enum Name="LibMyBikes.bus.EnumColor">
+    <Position X="1.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAgAAAAAAAAAAAAAAAABAAAAAAAAAACA=</HashCode>
+      <FileName>bus\EnumColor.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="LibMyBikes.bus.EnumSuspension">
+    <Position X="8.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAADA=</HashCode>
+      <FileName>bus\EnumSuspension.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="LibMyBikes.bus.EnumBikeType">
+    <Position X="2.75" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAEAAAAAgAAAAAAAAAAAAAAAAAgAAAAAAAACA=</HashCode>
+      <FileName>bus\EnumBikeType.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="LibMyBikes.bus.EnumTransmission">
+    <Position X="6" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAQAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAACA=</HashCode>
+      <FileName>bus\EnumTransmission.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="LibMyBikes.bus.EnumTheftAlarm">
+    <Position X="6.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAQAAAAAAAAAAAAACAAAAAAAAAAAAAAACA=</HashCode>
+      <FileName>bus\EnumTheftAlarm.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Microsoft YaHei UI" Size="9" />
+</ClassDiagram>
